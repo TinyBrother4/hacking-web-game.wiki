@@ -1,1 +1,0 @@
-to report bugs go to my [discord](https://discord.gg/68tk9ZWCPx)
